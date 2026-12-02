@@ -85,10 +85,11 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "bumpp": "^12.3.0",
+    "changelogithub": "15.0.5",
     "tsdown": "^0.23.7",
     "typescript": "^6.0.3"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": "^22.22.2 || >=24.15.0"
   }
 }

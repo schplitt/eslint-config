@@ -1,0 +1,6 @@
+catalogMode: prefer
+shellEmulator: true
+trustPolicy: no-downgrade
+
+overrides:
+  changelogen>c12: ^3.3.4
